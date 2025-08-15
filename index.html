@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Avaliação da Merenda Escolar</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>🍽 Avalie a Merenda</h2>
+
+    <select id="refeicao">
+        <option value="">Selecione a refeição...</option>
+        <option value="Café da Manhã">☕ Café da Manhã</option>
+        <option value="Almoço">🍛 Almoço</option>
+        <option value="Lanche">🥪 Lanche</option>
+        <option value="Jantar">🍲 Jantar</option>
+    </select>
+
+
+    <div class="emojis">
+        <span class="emoji" data-value="1">😡</span>
+        <span class="emoji" data-value="2">😕</span>
+        <span class="emoji" data-value="3">😐</span>
+        <span class="emoji" data-value="4">😊</span>
+        <span class="emoji" data-value="5">😍</span>
+    </div>
+
+    <textarea placeholder="Deixe seu comentário..."></textarea>
+
+    <button id="submit">Enviar Avaliação</button>
+    <div class="success">✅ Avaliação enviada com sucesso!</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
